@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Apupojat Vault",
+    "slug": "apupojat-vault",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "bundleIdentifier": "com.apupojat.vault",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCalendarsUsageDescription": "Sovellus lisää huomisen suunnitellut taskit kalenteriisi.",
+        "NSCalendarsFullAccessUsageDescription": "Sovellus lisää huomisen suunnitellut taskit kalenteriisi.",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    },
+    "plugins": [
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Sovellus lisää suunnitellut taskit kalenteriisi."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_AFTER_eas_init"
+      }
+    }
+  }
+}
